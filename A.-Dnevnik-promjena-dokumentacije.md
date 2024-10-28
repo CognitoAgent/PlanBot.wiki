@@ -1,0 +1,1 @@
+* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
