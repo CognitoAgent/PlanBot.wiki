@@ -4,4 +4,4 @@
 # PlanBot 
 ##### Tim: <TG11.2>
 ##### PlanBot
-##### Nastavnik:
+##### Nastavnik: Vlado Sruk
