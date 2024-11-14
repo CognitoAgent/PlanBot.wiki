@@ -3,7 +3,7 @@
 |0.1|Napravljen predložak|Ime člana|30.10.2023|
 |0.2|Opis projektnog zadatka(1. stranica)|Lea Gojšić|31.10.2024.|
 |0.3|Dodani funkcionalni zahtjevi|Lea Gojšič|3.11.2024.|
-|0.4|||
+|0.4|Dodan opis baze podataka i njene tablice|Josip Galić|12.11.2024.|
 |0.5|||
 
 
