@@ -7,6 +7,7 @@
 |0.5|Analiza zahtjeva|Lea Gojšić|13.11.2024.|
 |0.6|Uređen opis projektnog zadatka|Lea Gojšić|15.11.2024.|
 |0.7|Dodani sekundarni aktori|Lea Gojšić|15.11.2024.|
+|0.8|Dodani sastanci u aktivnostima grupe|Josip Galić|15.11.2024.|
 
 
 
