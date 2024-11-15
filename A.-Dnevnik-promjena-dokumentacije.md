@@ -6,10 +6,10 @@
 |0.4|Dodan stil arhitekure|Nina Karavanić|12.11.2024.|
 |0.5|Analiza zahtjeva|Lea Gojšić|13.11.2024.|
 |0.6|Uređen opis projektnog zadatka|Lea Gojšić|15.11.2024.|
+|0.7|Dodani sekundarni aktori|Lea Gojšić|15.11.2024.|
 
 
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.                                                                                                             
 >                                                                                                                                                     
 > Zašto? Olakšano praćenje ključnim dionicima.
