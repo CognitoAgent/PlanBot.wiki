@@ -5,6 +5,7 @@
 |0.3|Dodani funkcionalni zahtjevi|Lea Gojšić|3.11.2024.|
 |0.4|Dodan opis baze podataka i njene tablice|Josip Galić|12.11.2024.|
 |0.5|Analiza zahtjeva|Lea Gojšić|13.11.2024.|
+|0.6|Uređen opis projektnog zadatka|Lea Gojšić|15.11.2024.|
 
 
 
