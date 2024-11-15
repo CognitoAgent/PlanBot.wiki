@@ -1,9 +1,9 @@
 |Rev.|Opis promjene/dodatka|Autori|Datum|
 |----|---------------------|------|-----|
-|0.1|Napravljen predložak|Ime člana|30.10.2023|
-|0.2|Opis projektnog zadatka(1. stranica)|Lea Gojšić|31.10.2024.|
-|0.3|Dodani funkcionalni zahtjevi|Lea Gojšić|3.11.2024.|
-|0.4|Dodan opis baze podataka i njene tablice|Josip Galić|12.11.2024.|
+|0.1|Opis projektnog zadatka(1. stranica)|Lea Gojšić|31.10.2024.|
+|0.2|Dodani funkcionalni zahtjevi|Lea Gojšić|3.11.2024.|
+|0.3|Dodan opis baze podataka i njene tablice|Josip Galić|12.11.2024.|
+|0.4|Dodan stil arhitekure|Nina Karavanić|12.11.2024.|
 |0.5|Analiza zahtjeva|Lea Gojšić|13.11.2024.|
 |0.6|Uređen opis projektnog zadatka|Lea Gojšić|15.11.2024.|
 
