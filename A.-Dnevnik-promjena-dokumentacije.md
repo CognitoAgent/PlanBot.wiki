@@ -9,6 +9,7 @@
 |0.7|Dodani sekundarni aktori|Lea Gojšić|15.11.2024.|
 |0.8|Dodani sastanci u aktivnostima grupe|Josip Galić|15.11.2024.|
 |0.9|U arhitekturi i dizajnu sustava dodan dijagram baze podataka|Nina Karavanić|15.12.2024.|
+|1.0|Dodani obrasci uporabe, dijagrami obrazaca uporabe,sekvencijski dijagrami|Ema Mamić|16.12.2024|
 
 
 
