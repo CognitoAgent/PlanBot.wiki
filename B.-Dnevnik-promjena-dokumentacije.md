@@ -11,6 +11,7 @@
 |0.9|U arhitekturi i dizajnu sustava dodan dijagram baze podataka|Nina Karavanić|15.12.2024.|
 |1.0|Dodani obrasci uporabe, dijagrami obrazaca uporabe,sekvencijski dijagrami|Ema Mamić|16.12.2024|
 |1.1|Korištene tehnologije i alati|Lea Gojšić|5.1.2025.|
+|1.2|Dijagram razmještaja|Borna Maričak|20.1.2025.|
 
 
 
