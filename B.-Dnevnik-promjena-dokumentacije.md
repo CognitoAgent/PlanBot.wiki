@@ -12,7 +12,7 @@
 |1.0|Dodani obrasci uporabe, dijagrami obrazaca uporabe,sekvencijski dijagrami|Ema Mamić|16.12.2024|
 |1.1|Korištene tehnologije i alati|Lea Gojšić|5.1.2025.|
 |1.2|Dijagram razmještaja|Borna Maričak|20.1.2025.|
-|1.3|Analiza zahtjeva|Nina Karavanić|21.1.2025.|
+|1.3|Analiza zahtjeva, Arhitektura i dizajn, dorada|Nina Karavanić|21.1.2025.|
 
 
 
