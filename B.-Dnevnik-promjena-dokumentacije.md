@@ -15,6 +15,7 @@
 |1.3|Analiza zahtjeva, Arhitektura i dizajn, dorada|Nina Karavanić|21.1.2025.|
 |1.4| Azuriranje opisa projektnog zadatka|Josip Galić|22.1.2025.|
 |1.5| Azuriranje opisa obrazaca uporabe|Josip Galić|22.1.2025.|
+|1.6| Opis prisutpa aplikaciji na javnom poslužitelju|Nina Karavanić|23.1.2025.|
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.                                                                                                             
 >                                                                                                                                                     
