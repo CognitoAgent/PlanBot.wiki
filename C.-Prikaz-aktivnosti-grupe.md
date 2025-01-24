@@ -136,9 +136,9 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 * Arhitektura i dizajn sustava: Nina Karavanić(2h)
 * Baza podataka i tablice: Josip Galić (2h), B.Maričak(2h)
 * Dijagram razreda: Ema Mamić (2h)
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
+* Dijagram stanja: Ema Mamić (3h)
+* Dijagram aktivnosti: Ema Mamić (3h)
+* Dijagram komponenti: Ema Mamić (3h)
 * Korištene tehnologije i alati: Nina Karavanić (2h), Lea Gojšić (2h), Josip Galić (2h)
 * Ispitivanje programskog rješenja: Lea Gojšić (6h), Borna Maričak(6h)
 * Dijagram razmještaja: Ema Mamić (3h), Nina Karavanić (1h)
