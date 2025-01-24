@@ -60,6 +60,61 @@
 > * Nastavak rada na deploy-u aplikacije
 
 
+9. sastanak
+* Datum: 10. prosinca 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Kreiranje objava
+
+10. sastanak
+* Datum: 15. prosinca 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Mogućnost filtracije objava
+
+11. sastanak
+* Datum: 19. prosinca 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Stvaranje stranice za vlastite objave
+
+12. sastanak
+* Datum: 3. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Mogućnost prihvaćanja objave klikom na Accept
+
+
+13. sastanak
+* Datum: 6. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Početak embedda Google Maps u stranicu, dodavanje prijedloga
+
+14. sastanak
+* Datum: 12. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Dodavanje komentara na objavu
+
+15. sastanak
+* Datum: 15. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, L.Gojšić, E.Mamić, B.Maričak, J.Galić
+* Teme sastanka:
+> * Raspodjela zadataka za testiranje i wiki, te nastavak rada na funkcionalnostima aplikacije
+
+16. sastanak
+* Datum: 16. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, J.Galić
+* Teme sastanka:
+> * Završen embedd Google Karte u aplikaciju
+
+12. sastanak
+* Datum: 21. siječnja 2024.
+* Prisustvovali: N.Karavanić, T.Begović, L.Gojšić
+* Teme sastanka:
+> * Uređivanje aplikacije, dodavanje CSS-a
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz
