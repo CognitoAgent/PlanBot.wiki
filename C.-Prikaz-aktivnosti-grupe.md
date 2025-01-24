@@ -160,7 +160,7 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 
 # Kjučni izazovi i rješenja
 * Zaključno
-* Opis izazova: Tijekom provedbe projekta, naš tim se suočio s nekoliko značajnih izazova:
+Opis izazova: Tijekom provedbe projekta, naš tim se suočio s nekoliko značajnih izazova:
 
 - Zdravstveni problemi člana tima: Jedan od članova tima imao je zdravstvene probleme, što je zahtijevalo prilagodbu plana rada kako bi mu omogućili da svoj dio posla obavi s odgodom.
 
@@ -170,7 +170,7 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 
 - Nedostatak jednog člana tima: Planirani broj članova tima bio je sedam, no zbog okolnosti smo radili u sastavu od šest osoba, što je povećalo opterećenje na ostale članove tima.
 
-* Rješenja i naučene lekcije:
+Rješenja i naučene lekcije:
 
 - Fleksibilnost i podrška: Uvedene su prilagodbe u plan projektiranja kako bismo omogućili fleksibilniji raspored. Ovo je uključivalo fleksibilne rokove i redovite provjere stanja zdravlja i dobrobiti članova tima.
 
