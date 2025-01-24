@@ -19,6 +19,7 @@
 |1.7|Zakljucak i buduci rad|Nina Karavanić|24.1.2025.|
 |1.8| Zaključak i budući rad|Toma Begović|24.1.2025.|
 |1.9|Popis literature, dodani linkovi|Nina Karavanić|24.1.2025.|
+|2.0| Azuriranje prikaza aktivnosti grupe|Josip Galić|24.1.2025.|
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.                                                                                                             
 >                                                                                                                                                     
