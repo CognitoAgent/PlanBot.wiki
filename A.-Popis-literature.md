@@ -11,3 +11,4 @@ Kontinuirano osvježavanje Popisati sve reference i literaturu koja je pomogla p
 10. JSON Web Tokens, https://jwt.io/
 11. Maven Repository, https://mvnrepository.com/
 12. Java SE 21 & JDK 21, https://docs.oracle.com/en/java/javase/21/docs/api/index.html
+13. React, https://react.dev/
