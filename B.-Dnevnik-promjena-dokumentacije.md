@@ -23,6 +23,7 @@
 |2.1|Dovrsena home stranica|Nina Karavanić|24.1.2025.|
 |2.2|Dijagram komponenti|Lea Gojšić|24.1.2025.|
 |2.3|Ispitivanje komponenti i sustava|Borna Maričak|24.1.2025.|
+|2.4|Ispravljanje gramatičkih pogrešaka prisutnog dijela dokumentacije|Nina Karavanić|24.1.2025.|
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.                                                                                                             
 >                                                                                                                                                     
