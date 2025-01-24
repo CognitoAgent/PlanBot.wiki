@@ -139,21 +139,21 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 * Dijagram stanja
 * Dijagram aktivnosti
 * Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
+* Korištene tehnologije i alati: Nina Karavanić (2h), Lea Gojšić (2h), Josip Galić (2h)
+* Ispitivanje programskog rješenja: Lea Gojšić (6h), Borna Maričak(6h)
+* Dijagram razmještaja: Ema Mamić (3h), Nina Karavanić (1h)
+* Upute za puštanje u pogon: Nina Karavanić (2h)
 * Dnevnik sastajanja: Josip Galić(1h)
-* Zaključak i budući rad
-* Popis literature
-* SpringBoot Java: Nina Karavanić(18h), Josip Galić(5h)
+* Zaključak i budući rad: Nina Karavanić (2h), Lea Gojšić (1h), Borna Maričak(1h), Josip Galić (1h), Toma Begović (1h)
+* Popis literature: Nina Karavanić (1h)
+* SpringBoot Java: Nina Karavanić(50h), Josip Galić(15h)
 * nadograđivanje aplikacije: Nina Karavanić(10h), Josip Galić(8h), Toma Begović (8h)
-* ReactJS: Toma Begović(10h), Josip Galić(5h)
+* ReactJS: Toma Begović(50h), Josip Galić(30h)
 * izrada početne stranice: Josip Galić (2h)
 * izrada baze podataka: Nina Karavanić (3h)
 * deploy: Nina Karavanić(9h), Josip Galić(9h), Toma Begović (9h)
 * spajanje s bazom podataka: Nina Karavanić (1h)
-* izrada prezentacije: Nina Karavanić(2h), Lea Gojšić (3h)
+* izrada prezentacije: Nina Karavanić(2h), Lea Gojšić (5h)
 
 # Dijagram pregleda promjena
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
