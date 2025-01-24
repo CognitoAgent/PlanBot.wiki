@@ -135,7 +135,7 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 * Opis ostalih zahtjeva : Lea Gojšić(3h)
 * Arhitektura i dizajn sustava: Nina Karavanić(2h)
 * Baza podataka i tablice: Josip Galić (2h), B.Maričak(2h)
-* Dijagram razreda
+* Dijagram razreda: Ema Mamić (2h)
 * Dijagram stanja
 * Dijagram aktivnosti
 * Dijagram komponenti
