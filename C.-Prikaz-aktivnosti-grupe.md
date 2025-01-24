@@ -160,5 +160,21 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 
 # Kjučni izazovi i rješenja
 * Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+*Opis izazova: Tijekom provedbe projekta, naš tim se suočio s nekoliko značajnih izazova:
+
+- Zdravstveni problemi člana tima: Jedan od članova tima imao je zdravstvene probleme, što je zahtijevalo prilagodbu plana rada kako bi mu omogućili da svoj dio posla obavi s odgodom.
+
+- Problemi s CORS (Cross-Origin Resource Sharing): Susreli smo se s tehničkim problemima povezanim s CORS politikama, što je otežavalo integraciju frontend i backend dijelova naše aplikacije.
+
+- Poteškoće korištenja repozitorija: Jedan član tima, zadužen za rad na web stranici, nije na vrijeme otvorio repozitorij, što je rezultiralo poteškoćama u razvoju. Ova situacija bila je važna lekcija o važnosti pravovremenog pristupa i korištenja repozitorija.
+
+- Nedostatak jednog člana tima: Planirani broj članova tima bio je sedam, no zbog okolnosti smo radili u sastavu od šest osoba, što je povećalo opterećenje na ostale članove tima.
+
+*Rješenja i naučene lekcije:
+
+- Fleksibilnost i podrška: Uvedene su prilagodbe u plan projektiranja kako bismo omogućili fleksibilniji raspored. Ovo je uključivalo fleksibilne rokove i redovite provjere stanja zdravlja i dobrobiti članova tima.
+
+- Tehničko usavršavanje: Za rješavanje problema s CORS, ostvario se bolji uvid u problem proučavanjem literature i web stranica koje govore o navedenom.
+
+- Promoviranje odgovornosti: Incident s repozitorijem poslužio je kao temelj za razvoj boljih praksi u upravljanju i korištenju repozitorija, osiguravajući da svi članovi tima imaju adekvatan pristup i obuku za rad s alatima koji su im na raspolaganju.
+
